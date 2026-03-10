@@ -1,0 +1,14 @@
+{
+  "name": "napcat-openclaw-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NapCatQQ / OneBot11 bridge for OpenClaw-like backends",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "mock-backend": "node src/mock-backend.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "bridge": {
+    "listenHost": "0.0.0.0",
+    "listenPort": 8092,
+    "logLevel": "info",
+    "dataDir": "./data"
+  },
+  "onebot": {
+    "secret": "",
+    "path": "/onebot/event"
+  },
+  "qq": {
+    "selfId": "",
+    "allowPrivate": true,
+    "allowGroup": true,
+    "allowedGroups": [],
+    "requireMentionInGroup": true,
+    "sessionMode": {
+      "private": "per-user",
+      "group": "per-group-user"
+    }
+  },
+  "reply": {
+    "maxChars": 1800,
+    "emptyFallback": "我这边暂时没产出可发送内容。",
+    "errorFallback": "抱歉，这边处理消息时出了点问题。"
+  },
+  "backend": {
+    "type": "http-json",
+    "httpJson": {
+      "url": "http://127.0.0.1:8788/reply",
+      "timeoutMs": 120000,
+      "headers": {}
+    },
+    "command": {
+      "cmd": "",
+      "timeoutMs": 120000,
+      "env": {}
+    }
+  }
+}

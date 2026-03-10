@@ -1,0 +1,2 @@
+# 后续可替换为真正的 OpenClaw 适配器
+# 当前建议先用 bridge 自带的 http-json / command 模式验证链路。
